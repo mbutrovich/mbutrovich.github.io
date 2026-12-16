@@ -25,4 +25,3 @@ I earned my Ph.D. in Computer Science at [Carnegie Mellon University](https://ww
 Prior to Teradata, I worked at [Apple](https://www.apple.com), building lakehouse systems for the Data Platform team. I focused on [Apache DataFusion Comet](https://datafusion.apache.org/comet/), an accelerator for [Apache Spark](https://spark.apache.org).
 
 Before my doctorate I completed an M.Sc. in Computer Science, also at CMU. Earlier, I spent over eight years at [Western Digital](https://www.westerndigital.com) validating storage-device firmware while earning a B.Sc. in Computer Science & Engineering at [UC Irvine](https://uci.edu) and [Irvine Valley College](https://www.ivc.edu).
-

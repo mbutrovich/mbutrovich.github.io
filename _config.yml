@@ -4,12 +4,12 @@
 
 title: blank # the website title (if blank, full name will be used instead)
 first_name: Matt
-middle_name: 
+middle_name:
 last_name: Butrovich
 email: mbutrovich@gmail.com
-contact_note: 
+contact_note:
 description: Databaseologist # the ">" symbol means to ignore newlines until "footer_text:"
-footer_text: 
+footer_text:
 keywords: jekyll, jekyll-theme, academic-website, portfolio-website # add your own keywords or leave empty
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: 🛢️ # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
