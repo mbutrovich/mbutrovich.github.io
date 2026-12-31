@@ -16,7 +16,7 @@ selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 ---
 
-I am a distinguished engineer at [Teradata](https://www.teradata.com), working on the Advanced Research team in the Office of the CTO.
+I am a distinguished engineer on the Advanced Research team in [Teradata](https://www.teradata.com)'s Office of the CTO, designing data management systems for future workloads.
 
 In open source communities, I serve on the [Project Management Committee (PMC)](https://www.apache.org/foundation/governance/pmcs.html) for [Apache DataFusion](https://datafusion.apache.org) and am a committer for [Apache Arrow](https://arrow.apache.org) and [Apache Iceberg](https://iceberg.apache.org). I also contribute to [Apache Spark](https://spark.apache.org) and [Apache Parquet](https://parquet.apache.org).
 
